@@ -1,5 +1,5 @@
 {
-  "version": "2026-10-23T11:26:53Z",
+  "version": "2026-12-21T14:22:33Z",
   "by_source": {
     "luogu": {
       "B4539": "591",
@@ -38,7 +38,22 @@
       "P2367": "657",
       "P9749": "658",
       "P5661": "659",
-      "B3888": "662"
+      "B3888": "662",
+      "P17794": "705",
+      "P18145": "714",
+      "P18109": "715",
+      "P18110": "716",
+      "P18112": "718",
+      "P18146": "719",
+      "P18159": "720",
+      "P18115": "722",
+      "B2163": "740",
+      "P1885": "744",
+      "P1498": "745",
+      "B2140": "746",
+      "P18337": "749",
+      "P18339": "750",
+      "P18368": "757"
     },
     "codeforces": {
       "cf1668b": "592",
@@ -58,7 +73,9 @@
       "abc036a": "590",
       "abc048b": "589",
       "abc280d": "593",
-      "abc171e": "600"
+      "abc171e": "600",
+      "abc486b": "717",
+      "abc487a": "752"
     }
   },
   "by_my_id": {
@@ -247,6 +264,81 @@
       "source_id": "B3888",
       "source_url": "https://www.luogu.com.cn/problem/B3888"
     },
+    "705": {
+      "source": "luogu",
+      "source_id": "P17794",
+      "source_url": "https://www.luogu.com.cn/problem/P17794"
+    },
+    "714": {
+      "source": "luogu",
+      "source_id": "P18145",
+      "source_url": "https://www.luogu.com.cn/problem/P18145"
+    },
+    "715": {
+      "source": "luogu",
+      "source_id": "P18109",
+      "source_url": "https://www.luogu.com.cn/problem/P18109"
+    },
+    "716": {
+      "source": "luogu",
+      "source_id": "P18110",
+      "source_url": "https://www.luogu.com.cn/problem/P18110"
+    },
+    "718": {
+      "source": "luogu",
+      "source_id": "P18112",
+      "source_url": "https://www.luogu.com.cn/problem/P18112"
+    },
+    "719": {
+      "source": "luogu",
+      "source_id": "P18146",
+      "source_url": "https://www.luogu.com.cn/problem/P18146"
+    },
+    "720": {
+      "source": "luogu",
+      "source_id": "P18159",
+      "source_url": "https://www.luogu.com.cn/problem/P18159"
+    },
+    "722": {
+      "source": "luogu",
+      "source_id": "P18115",
+      "source_url": "https://www.luogu.com.cn/problem/P18115"
+    },
+    "740": {
+      "source": "luogu",
+      "source_id": "B2163",
+      "source_url": "https://www.luogu.com.cn/problem/B2163"
+    },
+    "744": {
+      "source": "luogu",
+      "source_id": "P1885",
+      "source_url": "https://www.luogu.com.cn/problem/P1885"
+    },
+    "745": {
+      "source": "luogu",
+      "source_id": "P1498",
+      "source_url": "https://www.luogu.com.cn/problem/P1498"
+    },
+    "746": {
+      "source": "luogu",
+      "source_id": "B2140",
+      "source_url": "https://www.luogu.com.cn/problem/B2140"
+    },
+    "749": {
+      "source": "luogu",
+      "source_id": "P18337",
+      "source_url": "https://www.luogu.com.cn/problem/P18337"
+    },
+    "750": {
+      "source": "luogu",
+      "source_id": "P18339",
+      "source_url": "https://www.luogu.com.cn/problem/P18339"
+    },
+    "757": {
+      "source": "luogu",
+      "source_id": "P18368",
+      "source_url": "https://www.luogu.com.cn/problem/P18368"
+    },
     "592": {
       "source": "codeforces",
       "source_id": "cf1668b",
@@ -326,6 +418,16 @@
       "source": "atcoder",
       "source_id": "abc171e",
       "source_url": "https://atcoder.jp/contests/abc171/tasks/abc171_e"
+    },
+    "717": {
+      "source": "atcoder",
+      "source_id": "abc486b",
+      "source_url": "https://atcoder.jp/contests/abc486/tasks/abc486_b"
+    },
+    "752": {
+      "source": "atcoder",
+      "source_id": "abc487a",
+      "source_url": "https://atcoder.jp/contests/abc487/tasks/abc487_a"
     }
   },
   "remote_prefixes": {
