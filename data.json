@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-22T03:43:19Z",
+  "version": "2026-12-25T07:44:54Z",
   "by_source": {
     "luogu": {
       "B4539": "591",
@@ -55,7 +55,9 @@
       "P18339": "750",
       "P18391": "756",
       "P18368": "757",
-      "P18386": "760"
+      "P18386": "760",
+      "P18387": "761",
+      "P18304": "762"
     },
     "codeforces": {
       "cf1668b": "592",
@@ -352,6 +354,16 @@
       "source": "luogu",
       "source_id": "P18386",
       "source_url": "https://www.luogu.com.cn/problem/P18386"
+    },
+    "761": {
+      "source": "luogu",
+      "source_id": "P18387",
+      "source_url": "https://www.luogu.com.cn/problem/P18387"
+    },
+    "762": {
+      "source": "luogu",
+      "source_id": "P18304",
+      "source_url": "https://www.luogu.com.cn/problem/P18304"
     },
     "592": {
       "source": "codeforces",
