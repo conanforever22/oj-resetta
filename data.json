@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-29T02:33:53Z",
+  "version": "2026-12-31T11:20:11Z",
   "by_source": {
     "luogu": {
       "B4539": "591",
@@ -60,7 +60,12 @@
       "P18304": "762",
       "P1677": "763",
       "P5095": "766",
-      "B4296": "767"
+      "B4296": "767",
+      "B4621": "770",
+      "B4622": "771",
+      "P12379": "772",
+      "P18508": "773",
+      "B4624": "777"
     },
     "codeforces": {
       "cf1668b": "592",
@@ -74,7 +79,9 @@
       "cf2266a": "653",
       "cf1517a": "660",
       "cf1285a": "661",
-      "cf59b": "666"
+      "cf59b": "666",
+      "cf2301a": "774",
+      "cf2301b": "775"
     },
     "atcoder": {
       "abc036a": "590",
@@ -385,6 +392,31 @@
       "source_id": "B4296",
       "source_url": "https://www.luogu.com.cn/problem/B4296"
     },
+    "770": {
+      "source": "luogu",
+      "source_id": "B4621",
+      "source_url": "https://www.luogu.com.cn/problem/B4621"
+    },
+    "771": {
+      "source": "luogu",
+      "source_id": "B4622",
+      "source_url": "https://www.luogu.com.cn/problem/B4622"
+    },
+    "772": {
+      "source": "luogu",
+      "source_id": "P12379",
+      "source_url": "https://www.luogu.com.cn/problem/P12379"
+    },
+    "773": {
+      "source": "luogu",
+      "source_id": "P18508",
+      "source_url": "https://www.luogu.com.cn/problem/P18508"
+    },
+    "777": {
+      "source": "luogu",
+      "source_id": "B4624",
+      "source_url": "https://www.luogu.com.cn/problem/B4624"
+    },
     "592": {
       "source": "codeforces",
       "source_id": "cf1668b",
@@ -444,6 +476,16 @@
       "source": "codeforces",
       "source_id": "cf59b",
       "source_url": "https://codeforces.com/problemset/problem/59/B"
+    },
+    "774": {
+      "source": "codeforces",
+      "source_id": "cf2301a",
+      "source_url": "https://codeforces.com/problemset/problem/2301/A"
+    },
+    "775": {
+      "source": "codeforces",
+      "source_id": "cf2301b",
+      "source_url": "https://codeforces.com/problemset/problem/2301/B"
     },
     "590": {
       "source": "atcoder",
